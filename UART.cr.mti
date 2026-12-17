@@ -1,0 +1,25 @@
+{C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/_testbench/tb_uart_tx.sv} {1 {vlog -work work -vopt -sv -stats=none {C:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\_testbench\tb_uart_tx.sv}
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) 'C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/UART.mpf' is used as the ini file.
+-- Compiling module tb_uart_tx
+
+Top level modules:
+	tb_uart_tx
+
+} {} {}} {C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/baud_generator.sv} {1 {vlog -work work -vopt -sv -stats=none {C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/baud_generator.sv}
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) 'C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/UART.mpf' is used as the ini file.
+-- Compiling module baud_generator
+
+Top level modules:
+	baud_generator
+
+} {} {}} {C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/uart_tx.sv} {1 {vlog -work work -vopt -sv -stats=none {C:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\uart_tx.sv}
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) 'C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/UART.mpf' is used as the ini file.
+-- Compiling module uart_tx
+
+Top level modules:
+	uart_tx
+
+} {} {}}

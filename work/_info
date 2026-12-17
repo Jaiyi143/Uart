@@ -1,0 +1,180 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+R0
+R1
+Z2 !s12c _opt2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+!s12c _opt
+R1
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z3 dC:/Users/Sergie/Desktop/CPLD/Embedded System/Uart
+T_opt
+!i145 1
+!i144 0
+!s110 1797313912
+VzTmc6:`^VbTajLS]@U1XK1
+04 11 4 work tb_baud_gen fast 0
+=1-c4efbba84374-6b20d577-100-1540
+R1
+Z4 !s12f OEM100
+Z5 !s12b OEM100
+!s124 OEM10U2 
+Z6 !s135 nogc
+Z7 o-quiet -auto_acc_if_foreign -work work +acc
+Z8 tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+Z9 OL;O;2025.2;82
+R3
+T_opt1
+!i145 1
+!i144 0
+!s110 1797325124
+VNG]Ak8j0:cVRCgB6YB=^P0
+Z10 04 10 4 work tb_uart_tx fast 0
+=4-c4efbba84374-6b210143-157-2828
+R1
+R4
+R5
+Z11 !s124 OEM10U3 
+R6
+R7
+R8
+n@_opt1
+R9
+R3
+T_opt2
+!i145 1
+!i144 0
+!s110 1797324581
+V:QUCXDcgXCS@lD]HndG210
+R10
+=1-c4efbba84374-6b20ff24-2ab-1ff4
+R1
+R4
+R5
+R11
+R6
+o-quiet -auto_acc_if_foreign -work work
+R8
+n@_opt2
+R9
+R3
+vbaud_generator
+2C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/baud_generator.sv
+Z12 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+!s110 1797325129
+!i10b 1
+!s100 VNMfNcRAo@;g0jViL3hO60
+IEmLQA_h6=z=G9`OWC>5WB1
+S1
+R3
+w1797314687
+8C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/baud_generator.sv
+FC:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/baud_generator.sv
+!i122 41
+L0 19 33
+Z13 VDg1SIo80bB@j0V0VzS_@n1
+Z14 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z15 !s108 1797325129.000000
+!s107 C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/baud_generator.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/baud_generator.sv|
+!i113 0
+Z16 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z17 tCvgOpt 0 defaultOptions 1085333592
+vtb_baud_gen
+2C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/_testbench/tb_baud_gen.sv
+R12
+!s110 1797313816
+!i10b 1
+!s100 8CdADfSLbA8LDVJFBJUTK1
+IREOXzmDUC1SIJT<a4Xz_E1
+S1
+R3
+w1797313729
+8C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/_testbench/tb_baud_gen.sv
+FC:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/_testbench/tb_baud_gen.sv
+!i122 0
+L0 4 42
+R13
+R14
+r1
+!s85 0
+31
+!s108 1797313816.000000
+!s107 C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/_testbench/tb_baud_gen.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/_testbench/tb_baud_gen.sv|
+!i113 0
+R16
+R17
+vtb_uart_tx
+2C:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\_testbench\tb_uart_tx.sv
+R12
+Z18 !s110 1797325130
+!i10b 1
+!s100 AniCNTGfE7fGgNR9m5]]D2
+Imf8MTGE>_7MP;2k9jPLiX1
+S1
+R3
+w1797325111
+8C:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\_testbench\tb_uart_tx.sv
+FC:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\_testbench\tb_uart_tx.sv
+!i122 43
+L0 4 54
+R13
+R14
+r1
+!s85 0
+31
+!s108 1797325130.000000
+!s107 C:\\Users\\Sergie\\Desktop\\CPLD\\Embedded System\\Uart\\_testbench\\tb_uart_tx.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\_testbench\tb_uart_tx.sv|
+!i113 0
+R16
+R17
+vuart_tx
+2C:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\uart_tx.sv
+R12
+R18
+!i10b 1
+!s100 FA9>AO672Z02FiHEmTXRZ2
+I1;Lj;6;fg;D?KLU@D;gDF0
+S1
+R3
+w1797318358
+8C:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\uart_tx.sv
+FC:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\uart_tx.sv
+!i122 42
+L0 16 75
+R13
+R14
+r1
+!s85 0
+31
+R15
+!s107 C:\\Users\\Sergie\\Desktop\\CPLD\\Embedded System\\Uart\\uart_tx.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:\Users\Sergie\Desktop\CPLD\Embedded System\Uart\uart_tx.sv|
+!i113 0
+R16
+R17

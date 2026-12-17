@@ -1,0 +1,3 @@
+2 14 baud_generator 4 fast 54 C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/work 0 0 0 0 51 0
+2 7 uart_tx 4 fast 54 C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/work 0 0 0 0 96 0
+1 10 tb_uart_tx 4 fast 54 C:/Users/Sergie/Desktop/CPLD/Embedded System/Uart/work 0 0 0 0 111 0
